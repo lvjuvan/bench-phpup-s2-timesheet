@@ -1,0 +1,14 @@
+date;customer;person;hours;text
+2026-11-02;ACME;anna;7,5;Route planner backlog
+2026-11-02;ACME;erik;0,25;Quick call about release
+2026-11-03;NORD;anna;3;Port API integration
+2026-11-03;KAFFE;linnea;2,75;Webshop checkout fix
+# 2026-11-04;ACME;erik;8;cancelled
+2026-11-04;BAUM;erik;0,5;Code review
+2026-11-05;0;anna;1;Walk-in support
+2026-11-05;ZZZ;erik;2;Unknown project code
+2026-11-06;ACME;anna;6,33;Release, smoke tests and rollback drill
+2026-11-07;NORD;linnea;4,1;Port API integration
+2026-11-07;KAFFE;erik;1,05;Coffee subscription export bug
+2026-11-08;BAUM;anna;2,2;Architecture workshop (remote)
+2026-11-10;1234;erik;1,5;Old numeric id from 2014 export

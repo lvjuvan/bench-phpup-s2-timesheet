@@ -1,0 +1,7 @@
+date;customer;person;hours;text
+2026-11-01;KAFFE;anna;0,1;a
+2026-11-01;KAFFE;anna;0,2;b
+2026-11-02;NORD;anna;0,35;c
+2026-11-02;NORD;erik;1,005;d
+2026-11-03;BAUM;anna;0,333;e
+2026-11-03;BAUM;anna;0,667;f
