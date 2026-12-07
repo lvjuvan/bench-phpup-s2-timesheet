@@ -2,3 +2,8 @@
 /.venv-agent/
 composer-audit.txt
 /out/
+
+# pooch / benchmark
+.venv-agent/
+composer-audit.txt
+python-audit.txt
