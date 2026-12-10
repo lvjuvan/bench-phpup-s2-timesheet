@@ -4,10 +4,10 @@
  */
 class Money
 {
-    var $amount;
-    var $currency;
+    public $amount;
+    public $currency;
 
-    function Money($amount, $currency = 'SEK')
+    function __construct($amount, $currency = 'SEK')
     {
         $this->amount = $amount;
         $this->currency = $currency;

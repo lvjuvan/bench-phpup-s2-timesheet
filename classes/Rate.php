@@ -4,10 +4,10 @@
  */
 class Rate
 {
-    var $perHour;
-    var $minimumHours;
+    public $perHour;
+    public $minimumHours;
 
-    function Rate($perHour, $minimumHours = 0)
+    function __construct($perHour, $minimumHours = 0)
     {
         $this->perHour = $perHour;
         $this->minimumHours = $minimumHours;
