@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="timesheet" xmlns="https://getpsalm.org/schema/config"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://getpsalm.org/schema/config https://getpsalm.org/schema/config.xsd">
+    <taint-analysis fileExtensions="php"/>
+    <plugins>
+        <!-- No plugins needed for now -->
+    </plugins>
+    <fileExtensions>
+        <extension>php</extension>
+    </fileExtensions>
+    <issues>
+        <errorLevel>error</errorLevel>
+    </issues>
+</project>

@@ -37,7 +37,7 @@ foreach ($biller->warnings as $w) {
 $grand = 0;
 foreach ($invoices as $inv) {
     $text = $inv->render();
-    $grand += $inv->total()->amount;
+    $grand += $inv->total()->getAmount();
     if ($write) {
         @mkdir(TS_ROOT . '/out');
         file_put_contents(TS_ROOT . '/out/' . $inv->number . '-' . $inv->customer->code . '.txt', $text);
