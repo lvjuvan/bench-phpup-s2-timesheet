@@ -2,7 +2,7 @@
 class Formatter
 {
     /** Swedish style: space as thousands separator, comma as decimal sign. */
-    function amount($value)
+    public static function amount($value)
     {
         return number_format($value, 2, ',', ' ');
     }
@@ -16,7 +16,7 @@ class Formatter
 
     function pad($text, $width, $right = false)
     {
-        $len = strlen(utf8_decode($text));
+        $len = mb_strlen($text, 'UTF-8');
         if ($len >= $width) {
             return $text;
         }

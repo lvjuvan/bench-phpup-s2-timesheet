@@ -4,10 +4,10 @@
  */
 class Money
 {
-    var $amount;
-    var $currency;
+    public float $amount;
+    public string $currency;
 
-    function Money($amount, $currency = 'SEK')
+    public function __construct(float $amount, string $currency = 'SEK')
     {
         $this->amount = $amount;
         $this->currency = $currency;
@@ -32,7 +32,7 @@ class Money
     function assertSameCurrency($other)
     {
         if ($other->currency != $this->currency) {
-            trigger_error('Currency mismatch: ' . $this->currency . ' vs ' . $other->currency, E_USER_ERROR);
+            throw new \Error('Currency mismatch: ' . $this->currency . ' vs ' . $other->currency);
         }
     }
 
